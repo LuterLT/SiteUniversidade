@@ -1,0 +1,58 @@
+
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(imagens/fundo2.png);
+
+}
+body .main{
+    align-self: flex-start;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 80vh;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    padding-bottom: 5px;
+    padding-right: 15px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+hr { 
+  border: none;  /* remove estilos padrão do navegador */    
+  height: 1px;          /* define espessura */
+  background: #333;     /* cor visível */
+  margin: 10px 0;       /* espaço em cima e embaixo */
+}
+
+.caixaTexto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 25vh;
+    padding-right: 25vh;
+}
+
+.contatoEmail{
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    justify-content: center;
+    padding-left: 25vh;
+    padding-right: 25vh;
+}
+
+footer{
+    margin-top: 5vh;
+}
+

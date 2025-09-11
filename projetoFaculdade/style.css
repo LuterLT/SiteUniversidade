@@ -3,6 +3,7 @@ body{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    background-image: url(imagens/fundo.png);
 
 }
 header{
@@ -10,8 +11,9 @@ header{
     flex-direction: row;
     align-items: center;
     gap: 80vh;
-    margin-bottom: 5vh;
-    margin-top: 5vh;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    padding-bottom: 5px;
 }
 .main{
     display: flex;
